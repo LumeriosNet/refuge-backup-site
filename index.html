@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>refuge-backup</title>
+<style>
+  :root { --fg:#1d1d1f; --bg:#fafafa; --mute:#5f6368; --accent:#2b6cb0; --line:#e2e2e2; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8e8e8; --bg:#16181c; --mute:#a0a4ab; --accent:#7fb2ff; --line:#2c2f36; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:48px 16px; }
+  h1 { font-size:1.8rem; margin:0 0 .3rem; } h2 { font-size:1.15rem; margin-top:2.5rem; }
+  p.sub { color:var(--mute); margin-top:0; }
+  hr { border:0; border-top:1px solid var(--line); margin:2.5rem 0; }
+  a { color:var(--accent); } li { margin:.3rem 0; } code { font-size:.92em; }
+  footer { margin-top:3rem; color:var(--mute); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>refuge-backup</h1>
+  <p class="sub">Outil personnel de sauvegarde chiffrée pour Linux · <em>Personal encrypted backup tool for Linux</em></p>
+
+  <section lang="fr">
+    <p>refuge-backup est un petit outil <strong>à usage strictement personnel</strong>. Il sauvegarde les
+    fichiers d'un ordinateur sous Linux vers l'espace Google Drive de son propriétaire, à l'aide des logiciels
+    libres <a href="https://restic.net">restic</a> et <a href="https://rclone.org">rclone</a>.</p>
+    <ul>
+      <li>Les fichiers sont <strong>chiffrés sur l'ordinateur avant l'envoi</strong> : Google Drive ne stocke que des blocs illisibles.</li>
+      <li>L'accès demandé à Google Drive est restreint (<code>drive.file</code>) : l'outil ne voit que les fichiers qu'il a lui-même créés.</li>
+      <li>Tout s'exécute localement. Aucune donnée n'est transmise au développeur ni à un tiers.</li>
+    </ul>
+    <p>Ce n'est pas un service ouvert au public.</p>
+  </section>
+
+  <hr>
+
+  <section lang="en">
+    <h2>English</h2>
+    <p>refuge-backup is a small tool for <strong>strictly personal use</strong>. It backs up the files of a Linux
+    computer to its owner's own Google Drive, using the free software <a href="https://restic.net">restic</a>
+    and <a href="https://rclone.org">rclone</a>.</p>
+    <ul>
+      <li>Files are <strong>encrypted on the computer before upload</strong>: Google Drive only stores unreadable blocks.</li>
+      <li>Google Drive access is restricted (<code>drive.file</code>): the tool only sees the files it created itself.</li>
+      <li>Everything runs locally. No data is sent to the developer or to any third party.</li>
+    </ul>
+    <p>This is not a public service.</p>
+  </section>
+
+  <footer>
+    <a href="confidentialite.html">Règles de confidentialité · Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
